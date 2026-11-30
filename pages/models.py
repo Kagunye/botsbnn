@@ -29,7 +29,7 @@ class SiteSettings(models.Model):
                                 help_text='International format without + or spaces, e.g. 254712345678')
     address = models.CharField(max_length=200, default='Nairobi, Kenya')
     hours = models.CharField('Opening hours', max_length=100, default='Mon – Sat, 8:00am – 6:00pm')
-    kra_pin = models.CharField('KRA PIN', max_length=20, blank=True, help_text='Shown on quotations')
+    kra_pin = models.CharField('KRA PIN', max_length=20, blank=True, default='P052600653A', help_text='Shown on quotations')
     reg_no = models.CharField('Company reg. no.', max_length=40, blank=True, help_text='Shown on quotations')
     postal_address = models.CharField('Postal address', max_length=120, blank=True, help_text='e.g. P.O. Box 12345-00100, Nairobi')
 
